@@ -1,0 +1,5 @@
+{
+  "name": "Quản lý Khách sạn LuxeStay",
+  "description": "Hệ thống quản lý khách sạn toàn diện với theo dõi phòng thời gian thực, quản lý đặt phòng và phân tích dữ liệu được hỗ trợ bởi Supabase.",
+  "requestFramePermissions": []
+}
